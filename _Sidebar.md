@@ -8,4 +8,4 @@
 
 ***US Politics Study***
 
-* [US Politics Study Docs](https://github.com/network-analytics-services/wiki/US-Politics-Study-Docs)
+* [US Politics Study Docs](https://github.com/singnet/network-analytics-services/wiki/US-Politics-Study-Docs)
