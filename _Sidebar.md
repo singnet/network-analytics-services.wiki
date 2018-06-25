@@ -4,7 +4,7 @@
 
 ***Services***
 
-* [Services Docs](https://github.com/network-analytics-services/wiki/Services-Docs)
+* [Services Docs](https://github.com/singnet/network-analytics-services/wiki/Services-Docs)
 
 ***US Politics Study***
 
