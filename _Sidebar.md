@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home](https://github.com/network-analytics-services/wiki)
+* [Home](https://github.com/singnet/network-analytics-services/wiki)
 
 ***Services***
 
